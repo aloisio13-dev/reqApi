@@ -4,6 +4,10 @@ from auth.auth import token_required
 from db import get_connection
 
 app = Flask(__name__)
+app.config['SWAGGER'] ={ 
+    'title': 'Market API',
+    'uiversion': 3
+}
 swagger = Swagger(app)
 
 # Rota para inserir item em uma tabela específica
